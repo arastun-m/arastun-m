@@ -1,16 +1,14 @@
-## Hi there 👋
+## About Me 👋
 
-<!--
-**arastun-m/arastun-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I am a **PhD student in Artificial Intelligence at University of Exeter**.
+- 🏢 I am also a **visiting researcher at University College London (UCL) NLP**.
+- 🎓 Previously, I earned my **master's degree from Imperical College London**.
+- 🧐 I am particularly interested in **Multi-agent LLMs, Information Retrieval, and LLM Routing**.
+- 📫 Feel free to [contact](mailto:arastunmammadli@gmail.co) me if you are interested in working together.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <em>Always curious on making LLM multi-agent systems more collaborative, reliable, and efficient.</em>
+</p>
+
